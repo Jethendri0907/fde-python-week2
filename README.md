@@ -70,7 +70,7 @@ Loaded 13, skipped 3 (ids 9, 10, 5)
 Start Uvicorn from `src/expense_api`:
 
 ```bash
-uvicorn main:app --reload
+uvicorn src.expense_api.main:app --reload --port 8001
 ```
 
 The API is available at `http://127.0.0.1:8000`. Interactive Swagger UI is at `http://127.0.0.1:8000/docs`; ReDoc is at `http://127.0.0.1:8000/redoc`.
